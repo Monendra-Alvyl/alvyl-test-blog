@@ -1,6 +1,9 @@
 {
   "name": "Srikanth",
-  "photo": "/assets/cms/team/srikanth.jpg",
+  "role": "",
+  "photo": "/assets/cms/team/ac003e45b7bc3771e585d4e931fc21534f7cf67b-1x_1.png",
+  "photoAlt": "",
+  "quote": "",
   "linkedin": "https://www.linkedin.com/in/srikanth-satturi/",
   "order": 90,
   "showOnWebsite": true
