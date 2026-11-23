@@ -1,6 +1,9 @@
 {
   "name": "Suraj Kumar",
+  "role": "",
   "photo": "/assets/cms/team/suraj-kumar.jpg",
+  "photoAlt": "",
+  "quote": "The greatest skill one can develop is to reduce the time between idea and execution.",
   "linkedin": "https://www.linkedin.com/in/surajkumarofficially/",
   "order": 320,
   "showOnWebsite": true
