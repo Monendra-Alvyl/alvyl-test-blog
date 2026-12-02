@@ -1,10 +1,10 @@
 {
   "name": "Shalini Kuchur",
   "role": "",
-  "photo": "",
+  "photo": "/assets/cms/team/id.jpg",
   "photoAlt": "",
   "quote": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/shalini-kuchur-b584bb266/",
   "order": 999,
-  "showOnWebsite": false
+  "showOnWebsite": true
 }
