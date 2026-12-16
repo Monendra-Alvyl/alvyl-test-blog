@@ -3,7 +3,7 @@
 # to rebuild, so the change is live a few minutes later (instead of on the daily build).
 #
 # Needs one secret in the content repo: SITE_REPO_TOKEN, a fine-grained GitHub token for the website
-# repo (Monendra-Alvyl/alvyl-test) with "Contents: Read and write".
+# repo (alvyl/alvyl-website) with "Contents: Read and write".
 name: Rebuild the website
 
 on:
@@ -18,4 +18,4 @@ jobs:
       - name: Send cms-content to the website repo
         env:
           GH_TOKEN: ${{ secrets.SITE_REPO_TOKEN }}
-        run: gh api repos/Monendra-Alvyl/alvyl-test/dispatches -f event_type=cms-content
+        run: gh api repos/alvyl/alvyl-website/dispatches -f event_type=cms-content
