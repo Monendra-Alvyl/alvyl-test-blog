@@ -18,4 +18,4 @@ jobs:
       - name: Send cms-content to the website repo
         env:
           GH_TOKEN: ${{ secrets.SITE_REPO_TOKEN }}
-        run: gh api repos/Monendra-Alvyl/alvyl-test/dispatches -f event_type=cms-content
+        run: gh api repos/alvyl/alvyl-website/dispatches -f event_type=cms-content
