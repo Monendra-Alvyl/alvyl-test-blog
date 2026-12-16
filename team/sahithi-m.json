@@ -1,6 +1,9 @@
 {
   "name": "Sahithi M",
+  "role": "",
   "photo": "/assets/cms/team/sahithi-m.jpg",
+  "photoAlt": "",
+  "quote": "Sometimes the best ideas start imperfect. Embrace that, shape it, and make it great! :)",
   "linkedin": "https://www.linkedin.com/in/sahithi8/",
   "order": 110,
   "showOnWebsite": true
