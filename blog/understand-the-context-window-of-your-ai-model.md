@@ -7,7 +7,7 @@ coverAlt: "Dashed frame around the newest lines of a long page of text"
 author: hari-krishna
 categories:
   - tech
-draft: true
+draft: false
 ---
 
 If there is one habit that makes builders more effective with AI, it is understanding the context window of the model they use.
