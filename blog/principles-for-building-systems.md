@@ -7,7 +7,7 @@ coverAlt: "Concentric orange rings with small dots, like a system of connected p
 author: hari-krishna
 categories:
   - tech
-draft: true
+draft: false
 ---
 
 Principles are useful when you keep checking them. Here is a short list for building systems, whether they are software, machines or teams.
