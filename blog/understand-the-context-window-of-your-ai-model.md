@@ -1,13 +1,16 @@
 ---
-title: "Understand the context window of your AI model"
-excerpt: "Long AI sessions quietly lose context. Three questions to ask before you blame the model."
+title: Understand the context window of your AI model
+excerpt: Long AI sessions quietly lose context. Three questions to ask before you blame the model.
 publishedAt: 2026-12-30T04:00:00.000Z
+draft: false
 cover: /assets/cms/blog/understand-the-context-window-of-your-ai-model.png
-coverAlt: "Dashed frame around the newest lines of a long page of text"
+coverAlt: Dashed frame around the newest lines of a long page of text
 author: hari-krishna
 categories:
   - tech
-draft: false
+seo:
+  title: ''
+  description: ''
 ---
 
 If there is one habit that makes builders more effective with AI, it is understanding the context window of the model they use.
