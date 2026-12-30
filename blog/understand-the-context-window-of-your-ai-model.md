@@ -1,7 +1,7 @@
 ---
 title: Understand the context window of your AI model
 excerpt: Long AI sessions quietly lose context. Three questions to ask before you blame the model.
-publishedAt: 2026-12-30T04:00:00.000Z
+publishedAt: 2026-07-11T22:59:23.000Z
 draft: false
 cover: /assets/cms/blog/understand-the-context-window-of-your-ai-model.png
 coverAlt: Dashed frame around the newest lines of a long page of text

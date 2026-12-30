@@ -1,7 +1,7 @@
 ---
 title: Principles for building systems
 excerpt: Assume systems will fail. Choose simplicity. Measure before you optimise. A short list worth testing.
-publishedAt: 2026-12-30T18:23:00
+publishedAt: 2026-07-17T19:46:54.000Z
 draft: false
 cover: /assets/cms/blog/principles-for-building-systems.png
 coverAlt: Concentric orange rings with small dots, like a system of connected parts
