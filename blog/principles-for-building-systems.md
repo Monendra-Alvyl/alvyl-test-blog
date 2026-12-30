@@ -1,13 +1,16 @@
 ---
-title: "Principles for building systems"
-excerpt: "Assume systems will fail. Choose simplicity. Measure before you optimise. A short list worth testing."
-publishedAt: 2026-12-30T03:00:00.000Z
+title: Principles for building systems
+excerpt: Assume systems will fail. Choose simplicity. Measure before you optimise. A short list worth testing.
+publishedAt: 2026-12-30T18:23:00
+draft: false
 cover: /assets/cms/blog/principles-for-building-systems.png
-coverAlt: "Concentric orange rings with small dots, like a system of connected parts"
+coverAlt: Concentric orange rings with small dots, like a system of connected parts
 author: hari-krishna
 categories:
   - tech
-draft: false
+seo:
+  title: ''
+  description: ''
 ---
 
 Principles are useful when you keep checking them. Here is a short list for building systems, whether they are software, machines or teams.
